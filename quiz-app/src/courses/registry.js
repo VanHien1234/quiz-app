@@ -7,6 +7,14 @@ export const COURSES = [
     available: true,
     questionCount: 185,
   },
+  {
+    id: 'first-aid',
+    title: 'First Aid Quiz',
+    description:
+      'Trắc nghiệm sơ cứu cabin crew .',
+    available: true,
+    questionCount: 282,
+  },
 ]
 
 export function getCourseById(id) {

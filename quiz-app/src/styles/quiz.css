@@ -568,3 +568,36 @@ code {
     color: #4ade80;
   }
 }
+
+/* HTML courses (embed full standalone quiz pages) */
+.html-course {
+  display: flex;
+  flex-direction: column;
+  height: 100svh;
+  min-height: 100svh;
+  background: var(--bg, #fff);
+}
+
+.html-course__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--border, #e5e5e5);
+  flex-shrink: 0;
+}
+
+.html-course__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--text-h, #1a1a1a);
+}
+
+.html-course__frame {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  min-height: 0;
+}
